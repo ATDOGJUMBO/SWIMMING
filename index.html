@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌊 Overnight Swim Party – You're Invited!</title>
+  <meta name="description" content="Join us for an unforgettable overnight swimming party! Mark your available dates and RSVP now." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating bubbles background -->
+  <div class="bubbles-bg" aria-hidden="true">
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+    <div class="bubble"></div><div class="bubble"></div><div class="bubble"></div>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="badge-pill">🌙 Special Invitation</div>
+      <h1 class="hero-title">
+        Overnight<br />
+        <em>Swim Party</em>
+      </h1>
+      <p class="hero-subtitle">
+        Dive into the night under the stars ✨ — food, fun, and good vibes until sunrise!
+      </p>
+
+      <div class="hero-wave">
+        <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#0a0f1e"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DETAILS SECTION ========== -->
+  <section class="details" id="details">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Event Details</span>
+        <h2>What to Expect</h2>
+        <p>One epic night you'll never forget 🌊</p>
+      </div>
+      <div class="details-grid">
+        <div class="detail-card" id="detail-night">
+          <div class="detail-icon">🌃</div>
+          <h3>All-Night Swim</h3>
+          <p>Swim session starts at sunset and goes all the way to sunrise. The pool is yours!</p>
+        </div>
+        <div class="detail-card" id="detail-food">
+          <div class="detail-icon">🍖</div>
+          <h3>Barbecue & Snacks</h3>
+          <p>Grilled goodies, finger foods, cold drinks and midnight munchies ready all night.</p>
+        </div>
+        <div class="detail-card" id="detail-music">
+          <div class="detail-icon">🎵</div>
+          <h3>Music & Vibes</h3>
+          <p>Chill playlist, good energy, and your best friends — the perfect combo.</p>
+        </div>
+        <div class="detail-card" id="detail-stay">
+          <div class="detail-icon">🌅</div>
+          <h3>Stay Till Dawn</h3>
+          <p>Watch the sunrise together after a night full of memories. Bring your sleeping bag!</p>
+        </div>
+      </div>
+      <div class="packing-box">
+        <h3>🎒 What to Bring</h3>
+        <ul class="packing-list">
+          <li>👙 Swimsuit &amp; extra clothes</li>
+          <li>🛏️ Sleeping bag or blanket</li>
+          <li>🧴 Sunscreen &amp; toiletries</li>
+          <li>🍫 Your favorite snack to share</li>
+          <li>📷 Camera or phone (waterproof!)</li>
+          <li>😄 Good vibes only!</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RSVP + CALENDAR SECTION ========== -->
+  <section class="rsvp-section" id="rsvp">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📅 Availability</span>
+        <h2>When Can You Make It?</h2>
+        <p>Pick the dates that work for you and we'll choose the best night for everyone!</p>
+      </div>
+
+      <div class="rsvp-layout">
+
+        <!-- Left: RSVP Form -->
+        <div class="rsvp-form-card" id="rsvp-form-card">
+          <h3>Your Info</h3>
+          <form id="rsvp-form">
+            <div class="form-group">
+              <label for="name-input">Your Name</label>
+              <input type="text" id="name-input" placeholder="e.g. Maria Santos" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="emoji-input">Pick Your Avatar</label>
+              <div class="emoji-picker" id="emoji-picker">
+                <button type="button" class="emoji-opt selected" data-emoji="🐬" id="emoji-dolphin">🐬</button>
+                <button type="button" class="emoji-opt" data-emoji="🦈" id="emoji-shark">🦈</button>
+                <button type="button" class="emoji-opt" data-emoji="🐠" id="emoji-fish">🐠</button>
+                <button type="button" class="emoji-opt" data-emoji="🦀" id="emoji-crab">🦀</button>
+                <button type="button" class="emoji-opt" data-emoji="🌊" id="emoji-wave">🌊</button>
+                <button type="button" class="emoji-opt" data-emoji="⭐" id="emoji-star">⭐</button>
+                <button type="button" class="emoji-opt" data-emoji="🎉" id="emoji-party">🎉</button>
+                <button type="button" class="emoji-opt" data-emoji="🔥" id="emoji-fire">🔥</button>
+              </div>
+              <input type="hidden" id="selected-emoji" value="🐬" />
+            </div>
+            <div class="form-group">
+              <label>Selected Dates</label>
+              <div id="selected-dates-display" class="selected-dates-preview">
+                <span class="no-dates-msg">← Click dates on the calendar</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="note-input">Any Notes? <span>(optional)</span></label>
+              <textarea id="note-input" placeholder="e.g. I can only stay until 3am..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width" id="submit-rsvp-btn">
+              <span>Submit Availability</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Calendar -->
+        <div class="calendar-card" id="calendar-card">
+          <div class="calendar-header">
+            <button class="cal-nav-btn" id="prev-month" aria-label="Previous Month">&#8249;</button>
+            <div class="cal-month-year" id="cal-month-year">June 2026</div>
+            <button class="cal-nav-btn" id="next-month" aria-label="Next Month">&#8250;</button>
+          </div>
+          <div class="calendar-weekdays">
+            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span>
+            <span>Thu</span><span>Fri</span><span>Sat</span>
+          </div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+          <div class="calendar-legend">
+            <div class="legend-item"><span class="legend-dot dot-selected"></span> Your pick</div>
+            <div class="legend-item"><span class="legend-dot dot-popular"></span> Popular date</div>
+            <div class="legend-item"><span class="legend-dot dot-today"></span> Today</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ATTENDEES SECTION ========== -->
+  <section class="attendees-section" id="attendees">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🏊 Guest List</span>
+        <h2>Who's Coming?</h2>
+        <p>See who's already marked their availability!</p>
+      </div>
+      <div id="attendees-grid" class="attendees-grid">
+        <div class="no-attendees-msg" id="no-attendees-msg">
+          <div style="font-size:3rem">🌊</div>
+          <p>No RSVPs yet — be the first to dive in!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#06081a"/>
+      </svg>
+    </div>
+    <div class="footer-content">
+      <div class="footer-logo">🌊 Overnight Swim Party</div>
+      <p>Made with 💙 for friends &amp; good times</p>
+      <p class="footer-note">Questions? Just reach out to the host!</p>
+    </div>
+  </footer>
+
+  <!-- ========== SUCCESS TOAST ========== -->
+  <div class="toast" id="success-toast" role="alert">
+    <span class="toast-icon">🎉</span>
+    <span id="toast-msg">You're in! See you at the pool!</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
